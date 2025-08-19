@@ -1,0 +1,90 @@
+{
+  "name": "HARYONO",
+  "location": "South Jakarta 12720",
+  "linkedin": "@haryono-onoy",
+  "phone": "+62 87822022024",
+  "email": "haryonoaryo351@gmail.com",
+  "summary": "A DevOps Engineer driven by continuous improvement and progress in all areas, from system efficiency to personal development. Passionate about IT, especially infrastructure, and enthusiastic about adopting modern technologies to build more reliable, automated, and scalable systems.",
+  "experiences": [
+    {
+      "title": "DevOps Engineer",
+      "company": "PT Mid Solusi Nusantara (eSign & Qontak Tribe)",
+      "period": "May 2022 – Present",
+      "details": [
+        "Designed and managed CI/CD pipelines using Git, ArgoCD, and Helm.",
+        "Administered Kubernetes clusters on AWS (EKS), including provisioning and autoscaling.",
+        "Integrated Hardware Security Module (HSM) for digital signature.",
+        "Applied Terraform for automated and consistent Infrastructure as Code on AWS and GCP.",
+        "Enhanced system observability using Datadog, Prometheus, and centralized logging for alerts and tracing.",
+        "Collaborated with development teams to accelerate deployment processes and improve system reliability.",
+        "Migrated across multiple cloud platforms."
+      ],
+      "tools": ["Kubernetes", "Amazon EKS", "GitLab CI", "ArgoCD", "Terraform", "AWS", "GCP", "Datadog", "Docker", "Linux", "HSM", "IaC", "Alicloud"]
+    },
+    {
+      "title": "DevOps Engineer",
+      "company": "PT Haruka Evolusi Digital Utama",
+      "period": "April 2020 – March 2022",
+      "details": [
+        "Managed Kubernetes clusters (on-premise and cloud) for e-learning platform operations.",
+        "Built CI/CD pipelines using Git and Jenkins for microservice applications.",
+        "Automated infrastructure provisioning with Terraform and Bash scripts.",
+        "Integrated monitoring stack using Grafana, Prometheus, and Loki for log management.",
+        "Migrated legacy systems to container-based environments using Docker."
+      ],
+      "tools": ["Kubernetes", "Jenkins", "GitLab CI", "Terraform", "Docker", "AWS", "GCP", "Prometheus", "Grafana", "Linux", "IaC"]
+    },
+    {
+      "title": "System Administrator",
+      "company": "PT Myindo Cyber Media",
+      "period": "January 2017 – March 2020",
+      "details": [
+        "Installed and configured physical and virtual servers running Linux and Windows Server.",
+        "Implemented network systems, managed DNS and firewalls, and performed network troubleshooting.",
+        "Deployed Docker-based applications and managed versions using Git.",
+        "Monitored systems and services using custom scripts and open-source tools.",
+        "Introduced initial DevOps practices including simple CI/CD with Bash and Git Hooks."
+      ],
+      "tools": ["Linux", "Docker", "Git", "Bash", "Networking", "Server Hardware", "IaC", "CI/CD"]
+    }
+  ],
+  "education": [
+    {
+      "school": "STMIK STI&K Jakarta",
+      "degree": "Bachelor’s Degree in Information Systems",
+      "period": "September 2013 – January 2019"
+    }
+  ],
+  "projects": [
+    {
+      "name": "PT Garuda Indonesia",
+      "period": "2007–2020",
+      "role": "Implementation, System Admin, DevOps, Monitoring, Performance Tuning, Maintenance, Documentation",
+      "scope": "Online Travel Agent (OTA), Refund, Reconciliation, Garuda Online Sales"
+    },
+    {
+      "name": "PT Mandiri Taspen",
+      "period": "Jan 2021 – Jul 2021",
+      "role": "DevOps Implementation, Maintenance, Documentation",
+      "scope": "Verification System, Procurement, SOA, PM, LOS"
+    },
+    {
+      "name": "PT Telkomsigma",
+      "period": "2017 – 2018",
+      "role": "System Admin, Maintenance, Documentation",
+      "scope": "CRM Web Application"
+    },
+    {
+      "name": "PT DLS",
+      "period": "Apr 2018 – Apr 2019",
+      "role": "Sysadmin, DevOps, Monitoring, Performance Improvement, Documentation",
+      "scope": "Greenpages Mobile App (Android & iOS)"
+    },
+    {
+      "name": "PT Media Antarkota Jaya",
+      "period": "Sep 2019 – Sep 2020",
+      "role": "DevOps, Network & Infrastructure Engineer",
+      "scope": "poskota.id; Topology Design, Implementation, Monitoring"
+    }
+  ]
+}

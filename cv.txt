@@ -1,0 +1,18 @@
+HARYONO
+South Jakarta 12720 | LinkedIn: @haryono-onoy | +62 87822022024 | haryonoaryo351@gmail.com
+Professional Summary
+A DevOps Engineer driven by continuous improvement and progress in all areas, from system efficiency to personal development. Passionate about IT, especially infrastructure, and enthusiastic about adopting modern technologies to build more reliable, automated, and scalable systems.
+Experiences
+DevOps Engineer
+PT Mid Solusi Nusantara (eSign & Qontak Tribe) | May 2022 – Present
+- Designed and managed CI/CD pipelines using Git, ArgoCD, and Helm. - Administered Kubernetes clusters on AWS (EKS), including provisioning and autoscaling. - Integrated Hardware Security Module (HSM) for digital signature. - Applied Terraform for automated and consistent Infrastructure as Code on AWS and GCP. - Enhanced system observability using Datadog, Prometheus, and centralized logging for alerts and tracing. - Collaborated with development teams to accelerate deployment processes and improve system reliability. - Migrated across multiple cloud platforms. Tools: Kubernetes · Amazon EKS · GitLab CI · ArgoCD · Terraform · AWS · GCP · Datadog · Docker · Linux · HSM · IaC · Alicloud
+DevOps Engineer
+PT Haruka Evolusi Digital Utama | April 2020 – March 2022
+- Managed Kubernetes clusters (on-premise and cloud) for e-learning platform operations. - Built CI/CD pipelines using Git and Jenkins for microservice applications. - Automated infrastructure provisioning with Terraform and Bash scripts. - Integrated monitoring stack using Grafana, Prometheus, and Loki for log management. - Migrated legacy systems to container-based environments using Docker. Tools: Kubernetes · Jenkins · GitLab CI · Terraform · Docker · AWS · GCP · Prometheus · Grafana · Linux · IaC
+System Administrator
+PT Myindo Cyber Media | January 2017 – March 2020
+- Installed and configured physical and virtual servers running Linux and Windows Server. - Implemented network systems, managed DNS and firewalls, and performed network troubleshooting. - Deployed Docker-based applications and managed versions using Git. - Monitored systems and services using custom scripts and open-source tools. - Introduced initial DevOps practices including simple CI/CD with Bash and Git Hooks. Tools: Linux · Docker · Git · Bash · Networking · Server Hardware · IaC · CI/CD
+Education
+STMIK STI&K Jakarta Bachelor’s Degree in Information Systems September 2013 – January 2019
+Projects
+PT Garuda Indonesia (2007–2020) Role: Implementation, System Admin, DevOps, Monitoring, Performance Tuning, Maintenance, Documentation Scope: Online Travel Agent (OTA), Refund, Reconciliation, Garuda Online Sales PT Mandiri Taspen (Jan 2021 – Jul 2021) Role: DevOps Implementation, Maintenance, Documentation Scope: Verification System, Procurement, SOA, PM, LOS PT Telkomsigma (2017 – 2018) Role: System Admin, Maintenance, Documentation Scope: CRM Web Application PT DLS (Apr 2018 – Apr 2019) Role: Sysadmin, DevOps, Monitoring, Performance Improvement, Documentation Scope: Greenpages Mobile App (Android & iOS) PT Media Antarkota Jaya (Sep 2019 – Sep 2020) Role: DevOps, Network & Infrastructure Engineer Scope: poskota.id; Topology Design, Implementation, Monitoring
